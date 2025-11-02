@@ -1,0 +1,6 @@
+# This file contains local configuration for the project
+# Copy this file to local.properties and add your API keys
+
+# OpenWeatherMap API Key
+# Get your API key from: https://openweathermap.org/api
+OPENWEATHER_API_KEY=your_api_key_here

@@ -1,0 +1,5 @@
+# Domain layer
+# This package will contain:
+# - Business logic
+# - Use cases (if needed)
+# - Domain models

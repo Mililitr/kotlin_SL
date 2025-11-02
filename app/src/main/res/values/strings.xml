@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Weather App</string>
+    
+    <!-- Input hints and labels -->
+    <string name="hint_city_input">Введите название города</string>
+    
+    <!-- Buttons -->
+    <string name="button_search">Найти</string>
+    <string name="button_refresh">Обновить</string>
+    
+    <!-- Weather data labels -->
+    <string name="label_humidity">Влажность:</string>
+    <string name="label_wind_speed">Скорость ветра:</string>
+    
+    <!-- Content descriptions -->
+    <string name="content_description_weather_icon">Иконка погоды</string>
+    
+    <!-- Formatted strings for weather data -->
+    <string name="format_temperature">%d°C</string>
+    <string name="format_humidity">%d%%</string>
+    <string name="format_wind_speed">%.1f м/с</string>
+    
+    <!-- Error messages -->
+    <string name="error_empty_city">Введите название города</string>
+    <string name="error_no_internet">Нет подключения к интернету</string>
+    <string name="error_timeout">Превышено время ожидания</string>
+    <string name="error_city_not_found">Город не найден</string>
+    <string name="error_auth">Ошибка авторизации</string>
+    <string name="error_server">Ошибка сервера, попробуйте позже</string>
+    <string name="error_http">Произошла ошибка: %d</string>
+    <string name="error_unknown">Неизвестная ошибка: %s</string>
+</resources>

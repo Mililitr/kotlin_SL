@@ -1,0 +1,5 @@
+# Data layer
+# This package will contain:
+# - API service interfaces
+# - Data models (API responses)
+# - Repository implementations
